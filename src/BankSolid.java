@@ -11,6 +11,8 @@ public class BankSolid {
         // Uji ISP: BisaDitarik[] salah = { ani, dewi };
         // Error: java: incompatible types: Deposito cannot be converted to BisaDitarik
 
+        // Uji SMS: cukup 1 baris yang diubah, yaitu baris di bawah ini
+        // (new EmailNotifikasi() -> new SmsNotifikasi()). ProsesAkhirBulan tidak diubah sama sekali.
         Notifikasi notifikasi = new EmailNotifikasi();
         ProsesAkhirBulan proses = new ProsesAkhirBulan(notifikasi);
         LaporanBank laporan = new LaporanBank();
