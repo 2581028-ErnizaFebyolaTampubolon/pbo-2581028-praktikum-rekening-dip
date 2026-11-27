@@ -11,7 +11,8 @@ public class BankSolid {
         // Uji ISP: BisaDitarik[] salah = { ani, dewi };
         // Error: java: incompatible types: Deposito cannot be converted to BisaDitarik
 
-        ProsesAkhirBulan proses = new ProsesAkhirBulan();
+        Notifikasi notifikasi = new EmailNotifikasi();
+        ProsesAkhirBulan proses = new ProsesAkhirBulan(notifikasi);
         LaporanBank laporan = new LaporanBank();
 
         laporan.cetakDaftar("========== REKENING AWAL ==========", semua);
